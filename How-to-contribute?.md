@@ -1,1 +1,38 @@
-[Octopoos/Seblod](https://github.com/Octopoos/SEBLOD)
+Firstly, go to [Octopoos/Seblod](https://github.com/Octopoos/SEBLOD) and create a fork (image 1). Choose where you want to fork the repositery (image2), and then clone it (image3). You've got to choose "Open in Desktop" (image 4). You've got to save it into your localhost (in our case, we use wamp, so we choose the "www" folder).
+
+![image 1](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img1.png?raw=true)
+_image 1 : Create a fork_
+***
+
+![image 2](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img2.png?raw=true)
+_image 2 : Where you want to fork_
+***
+
+![image 3](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img3.png?raw=true)
+_image 3 : Clone the repositery_
+***
+
+![image 4](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img4.png?raw=true)
+_image 4 : "Open in destop"_
+***
+
+Secondly, go to your github desktop application. "Seblod" has appeared in your left column (image 5). Then, download the latest version of joomla, unzip it and paste it into the Seblod folder. 
+
+![image 5](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img6.png?raw=true)
+_image 5 : "Seblod" has appeared_
+***
+
+Thirdly, install your joomla. Then, go to the "Extensions > Manage > Discover" part of your back end. Select all the plugins and click on "install". Come back to your github desktop application and create a new branch. Every future modifications will be noticed there (image 7).
+
+![image 7](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img13.png?raw=true)
+_image 7 : Create a new branch_
+***
+
+When you've done all your modifications, come back again into your github desktop application and give a summary to your modifications (image 8). Validate it and then create a pull request. Once you validate it, it's done, you've finished your contribution (image 9) ! 
+
+![image 8](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img15.png?raw=true)
+_image 8 : Give a summary_
+***
+
+![image 9](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img15.png?raw=true)
+_image 9 : Create a pull request_
