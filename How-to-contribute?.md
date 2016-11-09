@@ -13,7 +13,7 @@ _image 3 : Clone the repositery_
 ***
 
 ![image 4](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img4.png?raw=true)
-_image 4 : "Open in destop"_
+_image 4 : "Open in desktop"_
 ***
 
 Secondly, go to your github desktop application. "Seblod" has appeared in your left column (image 5). Then, download the latest version of joomla, unzip it and paste it into the Seblod folder. 
