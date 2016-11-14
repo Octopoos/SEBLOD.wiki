@@ -2,7 +2,7 @@ With this page, you will learn how to contribute code to the SEBLOD core.
 
 Before starting the tutorial you should:
 - create a [GitHub Account](https://github.com/join)
-- install [GitHub Desktop](https://desktop.github.com) app
+- install [GitHub Desktop](https://desktop.github.com) app (macOS or Windows)
 
 ***
 
