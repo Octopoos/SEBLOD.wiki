@@ -1,4 +1,4 @@
-With this page, you will learn how to contribute code to the SEBLOD project.
+With this page, you will learn how to contribute code to the SEBLOD core.
 
 Before starting the tutorial you should:
 - create a [GitHub Account](https://github.com/join)
