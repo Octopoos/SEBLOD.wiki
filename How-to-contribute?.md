@@ -44,5 +44,5 @@ When you've done all your modifications, come back again into your github deskto
 _image 8 : Give a summary_
 ***
 
-![image 9](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img15.png?raw=true)
+![image 9](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img17.png?raw=true)
 _image 9 : Create a pull request_
