@@ -46,3 +46,5 @@ _image 8 : Give a summary_
 
 ![image 9](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img17.png?raw=true)
 _image 9 : Create a pull request_
+
+The pull request is over. For every new modifications, create a new fork before a commit. You will be able to do new pull request.
