@@ -7,8 +7,8 @@ Before starting the tutorial you should:
 ***
 
 Firstly, go to the [Octopoos/SEBLOD](https://github.com/Octopoos/SEBLOD) repository, and create a fork (image 1).
-
-Choose where you want to fork it (image 2), and then clone it (image 3). Then click on "Open in Desktop" (image  4). And you should save it into your localhost (in this tutorial, we use Wamp, so we choose the "www" folder).
+Choose where you want to fork it (image 2), and then clone it (image 3).
+Then click on "Open in Desktop" (image  4). And you should save it into your localhost (in this tutorial, we use Wamp, so we choose the "www" folder).
 
 ![image 1](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img1.png?raw=true)
 _image 1 : Create a fork_
