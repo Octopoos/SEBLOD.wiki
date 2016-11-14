@@ -1,3 +1,9 @@
+With this page, you will learn how to contribute code to the SEBLOD project.
+
+Before starting the tutorial you should:
+- create a [GitHub Account](https://github.com/join)
+- install [GitHub Desktop](https://desktop.github.com) app
+
 Firstly, go to [Octopoos/Seblod](https://github.com/Octopoos/SEBLOD) and create a fork (image 1). Choose where you want to fork the repositery (image2), and then clone it (image3). You've got to choose "Open in Desktop" (image 4). You've got to save it into your localhost (in our case, we use wamp, so we choose the "www" folder).
 
 ![image 1](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img1.png?raw=true)
