@@ -15,18 +15,18 @@ _image 1 : Create a fork_
 ***
 
 ![image 2](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img2.png?raw=true)
-_image 2 : Where you want to fork_
+_image 2 : The place where to fork_
 ***
 
 ![image 3](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img3.png?raw=true)
-_image 3 : Clone the repositery_
+_image 3 : Clone the repository_
 ***
 
 ![image 4](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img4.png?raw=true)
 _image 4 : "Open in desktop"_
 ***
 
-Secondly, go to your github desktop application. "Seblod" has appeared in your left column (image 5). Then, download the latest version of joomla, unzip it and paste it into the Seblod folder. 
+Secondly, go to your GitHub Desktop application. "SEBLOD" has appeared in your left column (image 5). Then, download the latest version of joomla, unzip it and paste it into the Seblod folder. 
 
 ![image 5](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img6.png?raw=true)
 _image 5 : "Seblod" has appeared_
