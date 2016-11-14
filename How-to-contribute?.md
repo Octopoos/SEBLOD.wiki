@@ -19,7 +19,7 @@ _image 2 : The place where to fork_
 ***
 
 ![image 3](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img3.png?raw=true)
-_image 3 : Clone the repository_
+_image 3 : Clone the repository_ (from your fork and NOT from the initial repository)
 ***
 
 ![image 4](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img4.png?raw=true)
