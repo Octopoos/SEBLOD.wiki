@@ -38,7 +38,7 @@ Thirdly, install your joomla. Then, go to the "Extensions > Manage > Discover" p
 _image 7 : Create a new branch_
 ***
 
-When you've done all your modifications, come back again into your github desktop application and give a summary to your modifications (image 8). Validate it and then create a pull request. Once you validate it, it's done, you've finished your contribution (image 9) ! 
+When you've done all your modifications, come back again into your github desktop application and give a summary to your modifications (image 8). Validate it and then create a pull request. Don't forget to change the request destination to "Octopoos/Seblod" into the pull request window (red underline blue words on the image). Once you validate it, it's done, you've finished your contribution (image 9) ! 
 
 ![image 8](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img15.png?raw=true)
 _image 8 : Give a summary_
