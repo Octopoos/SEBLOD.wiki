@@ -26,10 +26,14 @@ _image 3 : Clone the repository_ (from your fork and NOT from the initial reposi
 _image 4 : "Open in desktop"_
 ***
 
-Secondly, go to your GitHub Desktop application. "SEBLOD" has appeared in your left column (image 5). Then, download the latest version of joomla, unzip it and paste it into the Seblod folder. 
-
 ![image 5](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img6.png?raw=true)
-_image 5 : "Seblod" has appeared_
+_image 5 : "SEBLOD" has appeared_
+***
+
+Now, download the latest version of Joomla! from downloads.joomla.org, unzip it and paste all files into the SEBLOD folder (of your localhost).
+
+![image 6](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/joolma.png?raw=true)
+_image 6 : Install Joomla!
 ***
 
 Thirdly, install your joomla. Then, go to the "Extensions > Manage > Discover" part of your back end. Select all the plugins and click on "install". Come back to your github desktop application and create a new branch. Every future modifications will be noticed there (image 7).
