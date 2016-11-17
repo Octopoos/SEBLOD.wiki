@@ -6,7 +6,7 @@ Before starting the tutorial you should:
 
 ***
 
-Firstly, go to the [Octopoos/SEBLOD](https://github.com/Octopoos/SEBLOD) repository, and create a fork (image 1).
+Go to the [Octopoos/SEBLOD](https://github.com/Octopoos/SEBLOD) repository, and create a fork (image 1).
 Choose where you want to fork it (image 2), and then clone it (image 3).
 Click on "Open in Desktop" (image  4). You should save it into your localhost (in this tutorial, we use Wamp, so we choose the "www" folder).
 
@@ -30,13 +30,13 @@ _image 4 : "Open in desktop"_
 _image 5 : "SEBLOD" has appeared_
 ***
 
-Now, download the latest version of Joomla! from downloads.joomla.org, unzip it and paste all files into the SEBLOD folder (of your localhost).
+Now, download the latest version of Joomla! from downloads.joomla.org, unzip it and paste all files into the SEBLOD folder (of your localhost). And make a fresh install of Joomla! (image 6)
 
 ![image 6](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/joomla.jpg?raw=true?raw=true)
 _image 6 : Install Joomla!
 ***
 
-Thirdly, install your joomla. Then, go to the "Extensions > Manage > Discover" part of your back end. Select all the plugins and click on "install". Come back to your github desktop application and create a new branch. Every future modifications will be noticed there (image 7).
+After installation, and authentication on the back-end, go to "Extensions > Manage > Discover". Select all the plugins and click on "install". Come back to your github desktop application and create a new branch. Every future modifications will be noticed there (image 7).
 
 ![image 7](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img13.png?raw=true)
 _image 7 : Create a new branch_
