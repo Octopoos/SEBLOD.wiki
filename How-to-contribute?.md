@@ -32,7 +32,7 @@ _image 5 : "SEBLOD" has appeared_
 
 Now, download the latest version of Joomla! from downloads.joomla.org, unzip it and paste all files into the SEBLOD folder (of your localhost). And make a fresh install of Joomla! (image 6)
 
-![image 6](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/joomla.jpg?raw=true?raw=true)
+![image 6](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/joomla!.jpg?raw=true?raw=true)
 _image 6 : Install Joomla!
 ***
 
