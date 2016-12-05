@@ -38,21 +38,24 @@ _image 6 : Install Joomla!_
 
 After installation, and authentication on the back-end, go to "Extensions > Manage > Discover". Select all items and click on "Install".
 Side note: ...
+
+![image 7](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/discover.jpg?raw=true)
+
 ***
 
-Come back to your github desktop application and create a new branch. Every future modifications will be noticed there (image 7).
+Come back to your github desktop application and create a new branch. Every future modifications will be noticed there (image 8).
 
-![image 7](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img13.png?raw=true)
-_image 7 : Create a new branch_
+![image 8](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img13.png?raw=true)
+_image 8 : Create a new branch_
 ***
 
-When you've done all your modifications, come back again into your github desktop application and give a summary to your modifications (image 8). Validate it and then create a pull request. Don't forget to change the request destination to "Octopoos/Seblod" into the pull request window (red underline blue words on the image 9). Once you validate it, it's done, you've finished your contribution (image 9) ! 
+When you've done all your modifications, come back again into your github desktop application and give a summary to your modifications (image 9). Validate it and then create a pull request. Don't forget to change the request destination to "Octopoos/Seblod" into the pull request window (red underline blue words on the image 10). Once you validate it, it's done, you've finished your contribution (image 10) ! 
 
-![image 8](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img15.png?raw=true)
-_image 8 : Give a summary_
+![image 9](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img15.png?raw=true)
+_image 9 : Give a summary_
 ***
 
-![image 9](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img17.png?raw=true)
-_image 9 : Create a pull request_
+![image 10](/Octopoos/Assets/blob/master/SEBLOD/Wiki/How-to-contribute/img17.png?raw=true)
+_image 10 : Create a pull request_
 
 The pull request is over. For every new modifications, create a new fork before a commit. You will be able to do new pull request.
